@@ -11,7 +11,7 @@ export default function Projects() {
             title: "Dashboard",
             desc: "Admin dashboard with analytics UI.",
             tech: ["React", "UI"],
-            live: "https://heba-dash-board.vercel.app/",
+            live: "https://admin-dashboard-gold-five-71.vercel.app/",
         },
         {
             title: "Education Platform",
