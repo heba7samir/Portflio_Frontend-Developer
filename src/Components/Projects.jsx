@@ -8,6 +8,12 @@ export default function Projects() {
             live:"https://hayah-lab-pro.vercel.app/",
         },
         {
+            title: "Book Shop",
+            desc: "Modern shopping experience built with React.",
+            tech: ["React", "Tailwind"],
+            live: "https://my-book-shop-one.vercel.app/",
+        },
+        {
             title: "Dashboard",
             desc: "Admin dashboard with analytics UI.",
             tech: ["React", "UI"],
